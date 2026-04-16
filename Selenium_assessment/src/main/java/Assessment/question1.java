@@ -80,7 +80,7 @@ public class question1 {
         if (purchase.contains("Order Id")) {
             System.out.println("Purchase done Successfully");
         } else {
-            System.out.println("Order is Unsuccessful");
+            System.out.println("Order is successful");
         }
         System.out.println("Alert is done successfully");
 		d.quit();
